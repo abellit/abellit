@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi, I'm Abel Uwabor 👋
+
+MSc Artificial Intelligence Student at Queen Mary University of London | Aspiring Research Scientist & ML Engineer
+
+I build and optimise advanced machine learning architectures, high-throughput data infrastructure, and real-time autonomous systems. My research interest sits at the intersection of statistical optimisation, reinforcement learning, and robust systemic evaluation. I focus on developing reproducible, mathematically sound code pipelines capable of handling technical uncertainty and complex data constraints.
+
+🔬 Looking for Research Assistant, Research Scientist, and Applied ML Engineering roles.
 
 <!--
 **abellit/abellit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
